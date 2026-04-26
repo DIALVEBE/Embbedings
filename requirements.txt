@@ -1,0 +1,16 @@
+# requirements.txt
+# Dependencias para el clasificador de sentimientos con BERT
+
+# Core
+torch>=2.0.0
+transformers>=4.30.0
+datasets>=2.14.0
+accelerate>=1.1.0
+
+# Métricas y evaluación
+evaluate>=0.4.0
+scikit-learn>=1.3.0
+
+# Utilidades
+numpy>=1.24.0
+pandas>=2.0.0
